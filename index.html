@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07090d" />
+    <title>devarafa</title>
+    <meta
+      name="description"
+      content="Mohamed is a Computer Science student and a React Front-End Developer building websites, web applications, and larger projects with clean code."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        var saved = 'dark';
+        try {
+          saved = localStorage.getItem('siteTheme') === 'light' ? 'light' : 'dark';
+        } catch (error) {
+          saved = 'dark';
+        }
+        document.documentElement.dataset.theme = saved;
+        document.documentElement.classList.toggle('dark', saved === 'dark');
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

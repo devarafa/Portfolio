@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Keystone Split favicon">
+  <title>Keystone Split</title>
+  <rect width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <g fill="#1D1D1F" stroke="#1D1D1F" stroke-width="4" stroke-linejoin="round">
+    <path d="M12 14 28 14 28 50 19 50Z"/>
+    <path d="M52 14 36 14 36 50 45 50Z"/>
+  </g>
+</svg>
